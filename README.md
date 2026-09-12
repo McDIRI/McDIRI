@@ -2,7 +2,7 @@
 - 👀 I’m interested in CYBERSECURITY 
 - 🌱 I’m currently Interning @ [NETWORKWALKS](https://networkwalks.com/)
 - 💞️ I’m looking to collaborate on cybersecurity ideas/project
-- 📫 How to reach me solomon@gmail.com , 
+- 📫 How to reach me solomon@gmail.com .
 
 
 
