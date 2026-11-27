@@ -1,6 +1,5 @@
 - 👋 Hi, I’m SOLOMON I. DIRI
 - 👀 I’m interested in CYBERSECURITY 
-- 🌱 I’m currently Interning @ [NETWORKWALKS](https://networkwalks.com/)
 - 💞️ I’m looking to collaborate on cybersecurity ideas/project
 - 📫 How to reach me solomon@gmail.com .
 
